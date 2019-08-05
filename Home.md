@@ -2,22 +2,22 @@
 
 Here is what the module does:
 
-## Get-PsModulePath.ps1
+## Get-PsModulePath
 
 ...
 
-## New-PsFunction.ps1
+## New-PsFunction
 
 ...
 
-## New-PsModule.ps1
+## New-PsModule
 
 ...
 
-## New-PsScript.ps1
+## New-PsScript
 
 ...
 
-## Set-PsModulePath.ps1
+## Set-PsModulePath
 
 ...
